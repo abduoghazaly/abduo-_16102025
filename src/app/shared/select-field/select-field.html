@@ -1,0 +1,11 @@
+<div class="select" (click)="openDropdown()" #selectDiv>
+  <div class="selection" [innerHTML]="selectedValue()?.label ?? 'Select Currency...'"></div>
+</div>
+<div class="optionContainer">
+  <div class="optionList" #optionList [ngClass]="{ hide: !isOpended() }">
+    @for (item of valueList(); track $index) {
+
+    <div class="option" [innerHTML]="item?.label" (click)="onSelect(item)"></div>
+    }
+  </div>
+</div>

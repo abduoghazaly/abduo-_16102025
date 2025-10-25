@@ -1,0 +1,43 @@
+<section>
+  <form [formGroup]="form">
+    <div class="card top">
+      <div class="inputField">
+        <app-select-field
+          [valueList]="currencyList()"
+          formControlName="mainCurrancy"
+          (change)="convert()"
+        ></app-select-field>
+      </div>
+      <div class="currancyValue">
+        {{ form.value.mainCurrancy?.sambole }} {{ form.value.mainValue }}
+      </div>
+    </div>
+    <div class="floatButton">
+      <div class="buttonContainer">
+        <button class="changeBTN" (click)="swap()">
+          <ng-icon name="matChangeCircleOutline"></ng-icon>
+        </button>
+      </div>
+    </div>
+    <div class="card bottom">
+      <div class="currancyValue">
+        {{ form.value.subCurrancy?.sambole }} {{ form.value.subValue }}
+      </div>
+      <div class="inputField">
+        <app-select-field
+          [valueList]="currencyList()"
+          formControlName="subCurrancy"
+          (change)="convert()"
+        ></app-select-field>
+      </div>
+    </div>
+  </form>
+</section>
+<section>
+  <div class="action">
+    <button class="refreshBTN" (click)="convert()">
+      <ng-icon name="matRefresh"></ng-icon>
+    </button>
+    <button class="detailsBTN" [routerLink]="form.value.mainCurrancy?.value">Details</button>
+  </div>
+</section>

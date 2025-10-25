@@ -1,0 +1,35 @@
+/* You can add global styles to this file, and also import other style files */
+@use '../public/styles/statics.scss' as *;
+@import url(../public/styles/font.scss);
+@import url(../public/styles/card.scss);
+@import url(../public/styles/input.scss);
+@import url(../public/styles/button.scss);
+
+* {
+  transition: all 0.75s ease-out;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  padding: 0;
+  margin: 0;
+  background-color: $gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+header {
+  padding: 2rem;
+  .headerTitle {
+    text-align: center;
+    color: $primary;
+    text-transform: capitalize;
+    font-size: 2.5rem;
+  }
+}
+
+section {
+  padding: 2rem;
+}

@@ -1,0 +1,57 @@
+@use 'statics' as *;
+
+.card {
+  background-color: $white;
+  box-shadow: $shadow;
+  padding: 1.5rem;
+  width: 70vw;
+  &.top {
+    border-start-start-radius: 2rem;
+    border-start-end-radius: 2rem;
+  }
+  &.bottom {
+    border-end-start-radius: 2rem;
+    border-end-end-radius: 2rem;
+  }
+}
+
+.floatButton {
+  height: 0.5rem !important;
+  width: 100%;
+  position: relative;
+  z-index: 99;
+  .buttonContainer {
+    position: absolute;
+    right: 1rem;
+    top: -1.75rem;
+    width: 4rem;
+    height: 4rem;
+    background-color: $gray;
+    border-radius: 99rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: inset $shadow;
+    .changeBTN {
+      cursor: pointer;
+      width: 3rem;
+      height: 3rem;
+      border-radius: 99rem;
+      background-color: $white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border: 0;
+      box-shadow: $shadow;
+      font-size: 2rem;
+      color: $primary;
+    }
+  }
+}
+
+.currancyValue {
+  width: 100%;
+  padding-inline: 2.5rem;
+  font-size: 2.5rem;
+  color: $primary;
+}
